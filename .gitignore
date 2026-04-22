@@ -1,0 +1,4 @@
+node_modules/
+task_manager.db
+.env
+.DS_Store
